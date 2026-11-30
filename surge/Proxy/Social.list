@@ -1,5 +1,5 @@
 # 策略: 🚀节点选择
-# 规则数: 877
+# 规则数: 879
 
 # DOMAIN
 DOMAIN,api.imem.app
@@ -834,6 +834,8 @@ IP-CIDR6,2a03:2887:ff00::/48,no-resolve
 IP-CIDR6,2a03:2887:ff02::/47,no-resolve
 IP-CIDR6,2a03:2887:ff03::/48,no-resolve
 IP-CIDR6,2a03:2887:ff04::/46,no-resolve
+IP-CIDR6,2a03:2887:ff05::/48,no-resolve
+IP-CIDR6,2a03:2887:ff06::/47,no-resolve
 IP-CIDR6,2a03:2887:ff09::/48,no-resolve
 IP-CIDR6,2a03:2887:ff0a::/48,no-resolve
 IP-CIDR6,2a03:2887:ff1b::/48,no-resolve

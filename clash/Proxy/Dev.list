@@ -1,5 +1,5 @@
 # 策略: 🚀节点选择
-# 规则数: 494
+# 规则数: 500
 
 # DOMAIN
 DOMAIN,api.statsig.com
@@ -8,6 +8,7 @@ DOMAIN,aws-toolkit-language-servers.amazonaws.com
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,cdn.usefathom.com
 DOMAIN,client-telemetry.us-east-1.amazonaws.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,idetoolkits-hostedfiles.amazonaws.com
 DOMAIN,telemetry.aws-language-servers.us-east-1.amazonaws.com
 # DOMAIN-KEYWORD
@@ -71,6 +72,7 @@ DOMAIN-SUFFIX,buckbuild.com
 DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,builtwithnix.org
 DOMAIN-SUFFIX,busybox.net
+DOMAIN-SUFFIX,cachix.org
 DOMAIN-SUFFIX,canonical.com
 DOMAIN-SUFFIX,cdn.jetbrains.com
 DOMAIN-SUFFIX,cdp.cloud.unity3d.com
@@ -102,6 +104,7 @@ DOMAIN-SUFFIX,cygwin.com
 DOMAIN-SUFFIX,cython.org
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,datalore.io
+DOMAIN-SUFFIX,debian.map.fastlydns.net
 DOMAIN-SUFFIX,debian.org
 DOMAIN-SUFFIX,deno.com
 DOMAIN-SUFFIX,deno.land
@@ -374,6 +377,7 @@ DOMAIN-SUFFIX,redislabs.com
 DOMAIN-SUFFIX,regex101.com
 DOMAIN-SUFFIX,remirepo.net
 DOMAIN-SUFFIX,renderingtoolkit.org
+DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,roblox-api.arkoselabs.com
 DOMAIN-SUFFIX,rocksdb.com
 DOMAIN-SUFFIX,rocksdb.net
@@ -447,6 +451,7 @@ DOMAIN-SUFFIX,tildacdn.com
 DOMAIN-SUFFIX,tildacdn.net
 DOMAIN-SUFFIX,tmimgcdn.com
 DOMAIN-SUFFIX,topcoder.com
+DOMAIN-SUFFIX,tortoisegit.org
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,ubuntu.com
@@ -465,6 +470,7 @@ DOMAIN-SUFFIX,videojs.com
 DOMAIN-SUFFIX,videolan.org
 DOMAIN-SUFFIX,videopress.com
 DOMAIN-SUFFIX,vim.org
+DOMAIN-SUFFIX,vivox.com
 DOMAIN-SUFFIX,w.org
 DOMAIN-SUFFIX,w3.org
 DOMAIN-SUFFIX,wapm.io

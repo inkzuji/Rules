@@ -1,5 +1,5 @@
 # 策略: 🍎苹果
-# 规则数: 1318
+# 规则数: 1319
 
 # DOMAIN-KEYWORD
 DOMAIN-KEYWORD,12diasderegalosdeitunes
@@ -553,6 +553,7 @@ DOMAIN-SUFFIX,calendarserver.org
 DOMAIN-SUFFIX,camelphat.com
 DOMAIN-SUFFIX,camelspaceeffect.com
 DOMAIN-SUFFIX,canada-beatsbydre.com
+DOMAIN-SUFFIX,captive.apple.com
 DOMAIN-SUFFIX,carbon.com
 DOMAIN-SUFFIX,carekit.org
 DOMAIN-SUFFIX,casque-fr.com
