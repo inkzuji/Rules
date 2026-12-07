@@ -1,5 +1,5 @@
 # 策略: 🤖️AI
-# 规则数: 489
+# 规则数: 495
 
 # 来源主题: AI/OpenAI
 # DOMAIN
@@ -144,8 +144,10 @@ DOMAIN,us-central1-xi-labs.cloudfunctions.net
 # DOMAIN-SUFFIX
 DOMAIN-SUFFIX,abacus.ai
 DOMAIN-SUFFIX,agentclientprotocol.com
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai21.com
 DOMAIN-SUFFIX,ai21labs.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aiproxy.io
 DOMAIN-SUFFIX,aleph-alpha.com
 DOMAIN-SUFFIX,allenai.org
@@ -330,6 +332,7 @@ DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,liquid.ai
 DOMAIN-SUFFIX,litellm.ai
 DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,llamaindex.ai
 DOMAIN-SUFFIX,lmnt.com
 DOMAIN-SUFFIX,lmstudio.ai
@@ -374,6 +377,7 @@ DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,ollama.ai
 DOMAIN-SUFFIX,ollama.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -429,6 +433,7 @@ DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,rytr.me
 DOMAIN-SUFFIX,sambanova.ai
 DOMAIN-SUFFIX,scrapingbee.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,serpapi.com
 DOMAIN-SUFFIX,serper.dev
 DOMAIN-SUFFIX,sider.ai
@@ -471,6 +476,7 @@ DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vast.ai
 DOMAIN-SUFFIX,vellum.ai
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,viggle.ai
 DOMAIN-SUFFIX,voice.ai
 DOMAIN-SUFFIX,voyageai.com

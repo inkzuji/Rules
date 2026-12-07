@@ -1,5 +1,5 @@
 # 策略: 🚀节点选择
-# 规则数: 1072
+# 规则数: 1078
 
 # DOMAIN
 DOMAIN,api.cloudflare.com
@@ -382,6 +382,7 @@ IP-CIDR,185.189.26.0/24,no-resolve
 IP-CIDR,185.193.28.0/22,no-resolve
 IP-CIDR,185.198.24.0/23,no-resolve
 IP-CIDR,185.207.92.0/24,no-resolve
+IP-CIDR,185.208.158.0/24,no-resolve
 IP-CIDR,185.209.154.0/24,no-resolve
 IP-CIDR,185.218.87.0/24,no-resolve
 IP-CIDR,185.220.20.0/24,no-resolve
@@ -545,6 +546,7 @@ IP-CIDR,204.68.111.0/24,no-resolve
 IP-CIDR,204.69.207.0/24,no-resolve
 IP-CIDR,205.203.78.0/24,no-resolve
 IP-CIDR,205.233.181.0/24,no-resolve
+IP-CIDR,205.234.120.0/24,no-resolve
 IP-CIDR,206.15.50.0/23,no-resolve
 IP-CIDR,206.15.53.0/24,no-resolve
 IP-CIDR,206.15.54.0/23,no-resolve
@@ -552,6 +554,7 @@ IP-CIDR,206.15.55.0/24,no-resolve
 IP-CIDR,206.15.56.0/21,no-resolve
 IP-CIDR,206.15.56.0/24,no-resolve
 IP-CIDR,206.15.58.0/23,no-resolve
+IP-CIDR,206.15.59.0/24,no-resolve
 IP-CIDR,206.15.60.0/22,no-resolve
 IP-CIDR,206.206.104.0/24,no-resolve
 IP-CIDR,207.189.149.0/24,no-resolve
@@ -589,6 +592,7 @@ IP-CIDR,212.189.86.0/23,no-resolve
 IP-CIDR,212.189.92.0/23,no-resolve
 IP-CIDR,212.239.86.0/24,no-resolve
 IP-CIDR,212.6.39.0/24,no-resolve
+IP-CIDR,212.74.47.0/24,no-resolve
 IP-CIDR,213.182.199.0/24,no-resolve
 IP-CIDR,213.182.217.0/24,no-resolve
 IP-CIDR,213.209.139.0/24,no-resolve
@@ -913,6 +917,7 @@ IP-CIDR,80.68.216.0/21,no-resolve
 IP-CIDR,80.93.202.0/24,no-resolve
 IP-CIDR,82.109.153.0/24,no-resolve
 IP-CIDR,82.139.216.0/23,no-resolve
+IP-CIDR,82.139.216.0/24,no-resolve
 IP-CIDR,82.139.217.0/24,no-resolve
 IP-CIDR,82.152.216.0/23,no-resolve
 IP-CIDR,82.152.216.0/24,no-resolve
@@ -997,6 +1002,7 @@ IP-CIDR,98.98.234.0/24,no-resolve
 IP-CIDR6,2001:500:210::/48,no-resolve
 IP-CIDR6,2001:501:210::/48,no-resolve
 IP-CIDR6,2001:503:ff40::/46,no-resolve
+IP-CIDR6,2001:678:13e4::/48,no-resolve
 IP-CIDR6,2001:678:19c::/48,no-resolve
 IP-CIDR6,2400:c760:a::/48,no-resolve
 IP-CIDR6,2400:cb00::/32,no-resolve

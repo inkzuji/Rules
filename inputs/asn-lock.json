@@ -1,8 +1,8 @@
 {
-  "sha256": "cb8dcc465b4a1e90940520c74ed87972ea962e390580912bfe4aa94bc82cf1d0",
+  "sha256": "e9322ef4050acd60bb430bda847d0cf7141140a1591c3ae00a5463ad34f5b29a",
   "database_type": "GeoLite2-ASN",
-  "build_epoch": 1795594502,
+  "build_epoch": 1796285746,
   "source": "https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb",
   "reader": "maxminddb-golang v1.12.0",
-  "bytes": 9081677
+  "bytes": 9099229
 }

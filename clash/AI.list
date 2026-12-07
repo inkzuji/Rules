@@ -1,5 +1,5 @@
 # 策略: 🤖️AI
-# 规则数: 489
+# 规则数: 495
 
 # DOMAIN
 DOMAIN,ai-gateway.vercel.sh
@@ -56,11 +56,13 @@ DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,abacus.ai
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,ai21.com
 DOMAIN-SUFFIX,ai21labs.com
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aiplatform.googleapis.com
 DOMAIN-SUFFIX,aiproxy.io
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
@@ -289,6 +291,7 @@ DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,liquid.ai
 DOMAIN-SUFFIX,litellm.ai
 DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,llamaindex.ai
 DOMAIN-SUFFIX,lmnt.com
 DOMAIN-SUFFIX,lmstudio.ai
@@ -350,6 +353,7 @@ DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -407,6 +411,7 @@ DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,rytr.me
 DOMAIN-SUFFIX,sambanova.ai
 DOMAIN-SUFFIX,scrapingbee.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,serpapi.com
 DOMAIN-SUFFIX,serper.dev
 DOMAIN-SUFFIX,sider.ai
@@ -451,6 +456,7 @@ DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vast.ai
 DOMAIN-SUFFIX,vellum.ai
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,viggle.ai
 DOMAIN-SUFFIX,voice.ai
 DOMAIN-SUFFIX,voyageai.com
