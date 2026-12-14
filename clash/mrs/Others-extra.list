@@ -1,5 +1,5 @@
 # 策略: 🚀节点选择
-# 规则数: 344
+# 规则数: 345
 
 # DOMAIN-KEYWORD
 DOMAIN-KEYWORD,-spotify-com
@@ -58,6 +58,7 @@ DOMAIN-KEYWORD,browserleaks
 DOMAIN-KEYWORD,bsky
 DOMAIN-KEYWORD,businessinsider
 DOMAIN-KEYWORD,buyitnow
+DOMAIN-KEYWORD,bybit
 DOMAIN-KEYWORD,calgon
 DOMAIN-KEYWORD,canon
 DOMAIN-KEYWORD,canva

@@ -1,5 +1,5 @@
 # 策略: 🚀节点选择
-# 规则数: 19126
+# 规则数: 19129
 
 # DOMAIN
 DOMAIN,auth.meta.com
@@ -62,6 +62,7 @@ DOMAIN-KEYWORD,browserleaks
 DOMAIN-KEYWORD,bsky
 DOMAIN-KEYWORD,businessinsider
 DOMAIN-KEYWORD,buyitnow
+DOMAIN-KEYWORD,bybit
 DOMAIN-KEYWORD,calgon
 DOMAIN-KEYWORD,canon
 DOMAIN-KEYWORD,canva
@@ -3422,6 +3423,7 @@ DOMAIN-SUFFIX,bustyoldsluts.com
 DOMAIN-SUFFIX,bustysammieblack.com
 DOMAIN-SUFFIX,buyaltera.com
 DOMAIN-SUFFIX,buyfast-paysmart.net
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buyitnowshop.net
 DOMAIN-SUFFIX,buymeacoff.ee
 DOMAIN-SUFFIX,buymeacoffee.com
@@ -6214,6 +6216,7 @@ DOMAIN-SUFFIX,fetishshrine.com
 DOMAIN-SUFFIX,fetlife.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffddff.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,fffdm.com
 DOMAIN-SUFFIX,fffucked.com
 DOMAIN-SUFFIX,fflnk.net

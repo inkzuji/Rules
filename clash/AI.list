@@ -1,5 +1,5 @@
 # 策略: 🤖️AI
-# 规则数: 495
+# 规则数: 497
 
 # DOMAIN
 DOMAIN,ai-gateway.vercel.sh
@@ -393,6 +393,8 @@ DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qodo.ai
 DOMAIN-SUFFIX,qpoe.com
 DOMAIN-SUFFIX,quillbot.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,read.ai
 DOMAIN-SUFFIX,recraft.ai
 DOMAIN-SUFFIX,refact.ai
