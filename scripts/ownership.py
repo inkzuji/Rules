@@ -35,7 +35,7 @@ SERVICE_DOMAINS = {
     'Proxy/YouTube': '''youtube.com youtube-nocookie.com youtu.be ytimg.com googlevideo.com
         youtubei.googleapis.com youtube.googleapis.com youtubeembeddedplayer.googleapis.com
         withyoutube.com youtubeeducation.com youtubefanfest.com youtubegaming.com
-        youtubekids.com youtubemobilesupport.com yt.be''',
+        youtubekids.com youtubemobilesupport.com yt.be youtube-3rd-party.com''',
     'Proxy/Google': '''google.com googleapis.com googleusercontent.com gstatic.com google
         gmail.com googlemail.com ggpht.com ggpht.cn 1e100.net doubleclick.net googlesyndication.com
         googleadservices.com googletagmanager.com googletagservices.com google-analytics.com

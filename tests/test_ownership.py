@@ -75,6 +75,16 @@ class OwnershipTests(unittest.TestCase):
                     build.merge(best, policy, [rule], source)
                     self.assert_owner(best, rule, '🚀节点选择', 'Proxy/YouTube')
 
+    def test_youtube_third_party_has_same_owner_in_both_source_orders(self):
+        rule = ('DOMAIN-SUFFIX', 'youtube-3rd-party.com', ())
+        sources = ('Proxy/YouTube', 'Proxy/Google')
+        for order in (sources, sources[::-1]):
+            with self.subTest(order=order):
+                best = {}
+                for source in order:
+                    build.merge(best, '🚀节点选择', [rule], source)
+                self.assert_owner(best, rule, '🚀节点选择', 'Proxy/YouTube')
+
     def test_general_microsoft_and_github_domains_do_not_become_copilot(self):
         for domain, expected in (('bing.com', 'Proxy/Microsoft'),
                                  ('www.bing.com', 'Proxy/Microsoft'),
