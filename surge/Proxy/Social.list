@@ -1,5 +1,5 @@
 # 策略: 🚀节点选择
-# 规则数: 883
+# 规则数: 885
 
 # DOMAIN
 DOMAIN,api.imem.app
@@ -493,6 +493,7 @@ DOMAIN-SUFFIX,markzuckerberg.com
 DOMAIN-SUFFIX,mastodon.online
 DOMAIN-SUFFIX,mastodon.social
 DOMAIN-SUFFIX,mbrx.app
+DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,mfmf.club
 DOMAIN-SUFFIX,mi.kochudaho.me
 DOMAIN-SUFFIX,mi.mashiro.site
@@ -884,6 +885,7 @@ IP-CIDR6,2c0f:ef78:3::/48,no-resolve
 IP-CIDR6,2c0f:ef78:5::/48,no-resolve
 IP-CIDR6,2c0f:ef78:9::/48,no-resolve
 IP-CIDR6,2c0f:ef78:c::/47,no-resolve
+IP-CIDR6,2c0f:ef78:e::/48,no-resolve
 # PROCESS-NAME
 PROCESS-NAME,Telegram.exe
 PROCESS-NAME,nekox.messenger

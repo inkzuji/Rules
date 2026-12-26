@@ -1,9 +1,10 @@
 # 策略: 🎮游戏
-# 规则数: 973
+# 规则数: 1001
 
 # DOMAIN-KEYWORD
 DOMAIN-KEYWORD,garena
 DOMAIN-KEYWORD,goto-game
+DOMAIN-KEYWORD,hypergryph
 DOMAIN-KEYWORD,konami
 DOMAIN-KEYWORD,leagueoflegends
 DOMAIN-KEYWORD,nexon
@@ -81,6 +82,8 @@ DOMAIN-SUFFIX,activematter.game
 DOMAIN-SUFFIX,activision.com
 DOMAIN-SUFFIX,activisionblizzard.com
 DOMAIN-SUFFIX,activisionblizzardmedia.com
+DOMAIN-SUFFIX,aki-game.com
+DOMAIN-SUFFIX,aki-game2.com
 DOMAIN-SUFFIX,aligames.com
 DOMAIN-SUFFIX,amdgaming.com
 DOMAIN-SUFFIX,amiibo.com
@@ -91,6 +94,8 @@ DOMAIN-SUFFIX,apexlegends.com
 DOMAIN-SUFFIX,appeeres.com
 DOMAIN-SUFFIX,arcaea.cn
 DOMAIN-SUFFIX,arcraiders.com
+DOMAIN-SUFFIX,arknights.com
+DOMAIN-SUFFIX,arknights.com.cn
 DOMAIN-SUFFIX,arma3.com
 DOMAIN-SUFFIX,armaplatform.com
 DOMAIN-SUFFIX,artstation.com
@@ -361,6 +366,7 @@ DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,heroesofthestorm.com
 DOMAIN-SUFFIX,heroesports.com
 DOMAIN-SUFFIX,herogame.com
+DOMAIN-SUFFIX,hgto.cc
 DOMAIN-SUFFIX,highmoonstudios.com
 DOMAIN-SUFFIX,historyofdota.com
 DOMAIN-SUFFIX,historyofdota.net
@@ -375,6 +381,8 @@ DOMAIN-SUFFIX,huanle.com
 DOMAIN-SUFFIX,humancoexperience.com
 DOMAIN-SUFFIX,humblebundle.com
 DOMAIN-SUFFIX,hutpromos.com
+DOMAIN-SUFFIX,hycdn.cn
+DOMAIN-SUFFIX,hycdn.com
 DOMAIN-SUFFIX,hyprsense.com
 DOMAIN-SUFFIX,i3839.com
 DOMAIN-SUFFIX,ihappystudio.cn
@@ -410,6 +418,11 @@ DOMAIN-SUFFIX,konamisportsclub.jp
 DOMAIN-SUFFIX,konamistyle.jp
 DOMAIN-SUFFIX,kraftonde.com
 DOMAIN-SUFFIX,ku25.com
+DOMAIN-SUFFIX,kurobbs.com
+DOMAIN-SUFFIX,kurogame.com
+DOMAIN-SUFFIX,kurogame.xyz
+DOMAIN-SUFFIX,kurogames-ads.com
+DOMAIN-SUFFIX,kurogames.com
 DOMAIN-SUFFIX,kyurem.com
 DOMAIN-SUFFIX,labycore.cn
 DOMAIN-SUFFIX,langrenclub.com
@@ -565,6 +578,7 @@ DOMAIN-SUFFIX,nintendoswitchtogether.com
 DOMAIN-SUFFIX,nintendowii.com
 DOMAIN-SUFFIX,noxygames.com
 DOMAIN-SUFFIX,nzsiteres.com
+DOMAIN-SUFFIX,octavedge.com
 DOMAIN-SUFFIX,offworldindustries.com
 DOMAIN-SUFFIX,offworldindustries.net
 DOMAIN-SUFFIX,op.gg
@@ -675,6 +689,7 @@ DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,riotpoints.com
 DOMAIN-SUFFIX,rmwxgame.com
 DOMAIN-SUFFIX,ro-blox.com
+DOMAIN-SUFFIX,ro.com
 DOMAIN-SUFFIX,roadblocks.com
 DOMAIN-SUFFIX,roblocks.com
 DOMAIN-SUFFIX,robloxdev.cn
@@ -719,6 +734,8 @@ DOMAIN-SUFFIX,simcity.com
 DOMAIN-SUFFIX,skate2.com
 DOMAIN-SUFFIX,sketchfab.com
 DOMAIN-SUFFIX,skinswap.com
+DOMAIN-SUFFIX,skland.com
+DOMAIN-SUFFIX,skland.net
 DOMAIN-SUFFIX,skydweller.cn
 DOMAIN-SUFFIX,skylanders.com
 DOMAIN-SUFFIX,sl916.com
@@ -799,6 +816,12 @@ DOMAIN-SUFFIX,swtor.net
 DOMAIN-SUFFIX,syxlgame.com
 DOMAIN-SUFFIX,take2games.com
 DOMAIN-SUFFIX,tanwan.com
+DOMAIN-SUFFIX,tapapks.com
+DOMAIN-SUFFIX,tapimg.com
+DOMAIN-SUFFIX,tapimg.net
+DOMAIN-SUFFIX,taptap.cn
+DOMAIN-SUFFIX,taptap.com
+DOMAIN-SUFFIX,taptapdada.com
 DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,tcfmglobal.com
 DOMAIN-SUFFIX,teamneedforspeed.com
@@ -909,6 +932,7 @@ DOMAIN-SUFFIX,wotblitz.com
 DOMAIN-SUFFIX,wowsblitz.com
 DOMAIN-SUFFIX,wplace.live
 DOMAIN-SUFFIX,wtmobile.com
+DOMAIN-SUFFIX,wutheringwaves.cn
 DOMAIN-SUFFIX,xbox
 DOMAIN-SUFFIX,xbox.co
 DOMAIN-SUFFIX,xbox.com
@@ -926,9 +950,13 @@ DOMAIN-SUFFIX,xboxplayanywhere.com
 DOMAIN-SUFFIX,xboxservices.com
 DOMAIN-SUFFIX,xboxstudios.com
 DOMAIN-SUFFIX,xbx.lv
+DOMAIN-SUFFIX,xd.cn
+DOMAIN-SUFFIX,xd.com
+DOMAIN-SUFFIX,xdcdn.net
 DOMAIN-SUFFIX,xdsummit.com
 DOMAIN-SUFFIX,xenoblade.com
 DOMAIN-SUFFIX,xhlsgs.com
+DOMAIN-SUFFIX,xindong.com
 DOMAIN-SUFFIX,xinwuji.com
 DOMAIN-SUFFIX,xishanju.com
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn

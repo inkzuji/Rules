@@ -1,7 +1,8 @@
 # 策略: 🚀节点选择
-# 规则数: 3
+# 规则数: 4
 
 # DOMAIN-KEYWORD
 DOMAIN-KEYWORD,blogspot
 DOMAIN-KEYWORD,bumptop
+DOMAIN-KEYWORD,doubleclick
 DOMAIN-KEYWORD,womenwill

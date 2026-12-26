@@ -1,11 +1,12 @@
 # 策略: 🚀节点选择
-# 规则数: 16
+# 规则数: 17
 
 # DOMAIN-SUFFIX
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtube.googleapis.com

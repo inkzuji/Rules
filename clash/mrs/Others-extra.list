@@ -1,5 +1,5 @@
 # 策略: 🚀节点选择
-# 规则数: 345
+# 规则数: 363
 
 # DOMAIN-KEYWORD
 DOMAIN-KEYWORD,-spotify-com
@@ -19,6 +19,7 @@ DOMAIN-KEYWORD,adobe
 DOMAIN-KEYWORD,airbnb
 DOMAIN-KEYWORD,airtable
 DOMAIN-KEYWORD,airwick
+DOMAIN-KEYWORD,akamai
 DOMAIN-KEYWORD,alfera
 DOMAIN-KEYWORD,alibabacloud
 DOMAIN-KEYWORD,alienware
@@ -27,11 +28,14 @@ DOMAIN-KEYWORD,alphera
 DOMAIN-KEYWORD,alpherafs
 DOMAIN-KEYWORD,amazonaws
 DOMAIN-KEYWORD,amzndns
+DOMAIN-KEYWORD,amzndns-cn
+DOMAIN-KEYWORD,analytics
 DOMAIN-KEYWORD,annas-archive
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 DOMAIN-KEYWORD,appdynamics
 DOMAIN-KEYWORD,appledaily
+DOMAIN-KEYWORD,appmetrica
 DOMAIN-KEYWORD,archive
 DOMAIN-KEYWORD,asana
 DOMAIN-KEYWORD,avito
@@ -54,6 +58,7 @@ DOMAIN-KEYWORD,braintreepayments
 DOMAIN-KEYWORD,brave
 DOMAIN-KEYWORD,bridgestone
 DOMAIN-KEYWORD,bridgestonecomercial
+DOMAIN-KEYWORD,browser
 DOMAIN-KEYWORD,browserleaks
 DOMAIN-KEYWORD,bsky
 DOMAIN-KEYWORD,businessinsider
@@ -64,11 +69,14 @@ DOMAIN-KEYWORD,canon
 DOMAIN-KEYWORD,canva
 DOMAIN-KEYWORD,cashpassport
 DOMAIN-KEYWORD,chatwhores
+DOMAIN-KEYWORD,cisco
 DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,clickup
 DOMAIN-KEYWORD,codecademy
 DOMAIN-KEYWORD,codepen
+DOMAIN-KEYWORD,connectcommerce
 DOMAIN-KEYWORD,coursera
+DOMAIN-KEYWORD,cyber-bay
 DOMAIN-KEYWORD,dailymail
 DOMAIN-KEYWORD,dashly
 DOMAIN-KEYWORD,dcard
@@ -77,6 +85,7 @@ DOMAIN-KEYWORD,deepl
 DOMAIN-KEYWORD,deepmind
 DOMAIN-KEYWORD,dettol
 DOMAIN-KEYWORD,diabrowser
+DOMAIN-KEYWORD,digicert
 DOMAIN-KEYWORD,digitalocean
 DOMAIN-KEYWORD,dropbox
 DOMAIN-KEYWORD,drweb
@@ -88,6 +97,7 @@ DOMAIN-KEYWORD,durex
 DOMAIN-KEYWORD,dynacw
 DOMAIN-KEYWORD,ebayclassifieds
 DOMAIN-KEYWORD,ebayenterprise
+DOMAIN-KEYWORD,ebaymotors
 DOMAIN-KEYWORD,economist
 DOMAIN-KEYWORD,elsevier
 DOMAIN-KEYWORD,embl
@@ -103,6 +113,7 @@ DOMAIN-KEYWORD,erolabs
 DOMAIN-KEYWORD,esrt
 DOMAIN-KEYWORD,expedia
 DOMAIN-KEYWORD,expressvpn
+DOMAIN-KEYWORD,farfetch
 DOMAIN-KEYWORD,faronics
 DOMAIN-KEYWORD,figma
 DOMAIN-KEYWORD,finish
@@ -202,6 +213,7 @@ DOMAIN-KEYWORD,nytimes
 DOMAIN-KEYWORD,okx-dns
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,ozonru
+DOMAIN-KEYWORD,panasonic
 DOMAIN-KEYWORD,paypal-center
 DOMAIN-KEYWORD,paypal-login
 DOMAIN-KEYWORD,paypalcommunity
@@ -214,12 +226,14 @@ DOMAIN-KEYWORD,pixiv
 DOMAIN-KEYWORD,pixnet
 DOMAIN-KEYWORD,playstation
 DOMAIN-KEYWORD,porngames
+DOMAIN-KEYWORD,practicalmoneyskills
 DOMAIN-KEYWORD,pypl
 DOMAIN-KEYWORD,qualcomm
 DOMAIN-KEYWORD,quickbooks
 DOMAIN-KEYWORD,qwant
 DOMAIN-KEYWORD,rakuten
 DOMAIN-KEYWORD,realamericanstories
+DOMAIN-KEYWORD,reckittbenckiser
 DOMAIN-KEYWORD,replicate
 DOMAIN-KEYWORD,reuters
 DOMAIN-KEYWORD,reverso
@@ -251,13 +265,16 @@ DOMAIN-KEYWORD,strepsils
 DOMAIN-KEYWORD,substack
 DOMAIN-KEYWORD,surfshark
 DOMAIN-KEYWORD,swisssign
+DOMAIN-KEYWORD,target
 DOMAIN-KEYWORD,technogym
 DOMAIN-KEYWORD,tegrazone
 DOMAIN-KEYWORD,terapeak
+DOMAIN-KEYWORD,tesla
 DOMAIN-KEYWORD,test-ipv6
 DOMAIN-KEYWORD,thomsonreuters
 DOMAIN-KEYWORD,tibet
 DOMAIN-KEYWORD,tiktokcdn-
+DOMAIN-KEYWORD,timeweb
 DOMAIN-KEYWORD,travelex
 DOMAIN-KEYWORD,trello
 DOMAIN-KEYWORD,tripadvisor
@@ -284,6 +301,7 @@ DOMAIN-KEYWORD,volvogroup
 DOMAIN-KEYWORD,volvopenta
 DOMAIN-KEYWORD,volvotruckcenter
 DOMAIN-KEYWORD,volvotrucks
+DOMAIN-KEYWORD,walmart
 DOMAIN-KEYWORD,webex
 DOMAIN-KEYWORD,wikileaks
 DOMAIN-KEYWORD,wildberries

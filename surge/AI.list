@@ -1,5 +1,5 @@
 # 策略: 🤖️AI
-# 规则数: 497
+# 规则数: 501
 
 # 来源主题: AI/OpenAI
 # DOMAIN
@@ -377,6 +377,7 @@ DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,ollama.ai
 DOMAIN-SUFFIX,ollama.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
@@ -416,6 +417,7 @@ DOMAIN-SUFFIX,qodo.ai
 DOMAIN-SUFFIX,qpoe.com
 DOMAIN-SUFFIX,quillbot.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,read.ai
 DOMAIN-SUFFIX,recraft.ai
@@ -457,6 +459,7 @@ DOMAIN-SUFFIX,supermaven.com
 DOMAIN-SUFFIX,sweep.dev
 DOMAIN-SUFFIX,synthesia.io
 DOMAIN-SUFFIX,syntx.ai
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,tabbyml.com
 DOMAIN-SUFFIX,tabnine.com
 DOMAIN-SUFFIX,talkai.info
@@ -474,6 +477,7 @@ DOMAIN-SUFFIX,trychroma.com
 DOMAIN-SUFFIX,turbopuffer.com
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vast.ai
