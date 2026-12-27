@@ -1,5 +1,5 @@
 # 策略: 🚀节点选择
-# 规则数: 1109
+# 规则数: 1116
 
 # DOMAIN
 DOMAIN,api.cloudflare.com
@@ -190,6 +190,7 @@ IP-CIDR,140.233.163.0/24,no-resolve
 IP-CIDR,140.233.180.0/24,no-resolve
 IP-CIDR,141.101.64.0/18,no-resolve
 IP-CIDR,141.11.202.0/23,no-resolve
+IP-CIDR,141.193.17.0/24,no-resolve
 IP-CIDR,141.193.213.0/24,no-resolve
 IP-CIDR,142.228.46.0/24,no-resolve
 IP-CIDR,143.14.142.0/24,no-resolve
@@ -233,6 +234,7 @@ IP-CIDR,153.51.216.0/21,no-resolve
 IP-CIDR,153.57.4.0/24,no-resolve
 IP-CIDR,153.79.172.0/23,no-resolve
 IP-CIDR,153.79.174.0/24,no-resolve
+IP-CIDR,154.16.12.0/24,no-resolve
 IP-CIDR,154.193.133.0/24,no-resolve
 IP-CIDR,154.193.184.0/24,no-resolve
 IP-CIDR,154.193.63.0/24,no-resolve
@@ -419,6 +421,7 @@ IP-CIDR,188.42.145.0/24,no-resolve
 IP-CIDR,188.42.88.0/23,no-resolve
 IP-CIDR,188.42.98.0/24,no-resolve
 IP-CIDR,188.95.12.0/24,no-resolve
+IP-CIDR,189.30.108.0/22,no-resolve
 IP-CIDR,189.31.213.0/24,no-resolve
 IP-CIDR,190.93.240.0/20,no-resolve
 IP-CIDR,191.101.212.0/22,no-resolve
@@ -427,6 +430,7 @@ IP-CIDR,192.103.56.0/24,no-resolve
 IP-CIDR,192.120.41.0/24,no-resolve
 IP-CIDR,192.133.11.0/24,no-resolve
 IP-CIDR,192.152.138.0/24,no-resolve
+IP-CIDR,192.189.107.0/24,no-resolve
 IP-CIDR,192.190.151.0/24,no-resolve
 IP-CIDR,192.236.26.0/24,no-resolve
 IP-CIDR,192.250.58.0/23,no-resolve
@@ -473,6 +477,7 @@ IP-CIDR,194.36.49.0/24,no-resolve
 IP-CIDR,194.36.55.0/24,no-resolve
 IP-CIDR,194.39.112.0/21,no-resolve
 IP-CIDR,194.41.114.0/24,no-resolve
+IP-CIDR,194.50.99.0/24,no-resolve
 IP-CIDR,194.53.53.0/24,no-resolve
 IP-CIDR,194.59.5.0/24,no-resolve
 IP-CIDR,194.77.208.0/24,no-resolve
@@ -730,6 +735,7 @@ IP-CIDR,5.226.179.0/24,no-resolve
 IP-CIDR,5.226.181.0/24,no-resolve
 IP-CIDR,5.226.183.0/24,no-resolve
 IP-CIDR,5.230.162.0/23,no-resolve
+IP-CIDR,5.230.163.0/24,no-resolve
 IP-CIDR,5.252.81.0/24,no-resolve
 IP-CIDR,5.83.149.0/24,no-resolve
 IP-CIDR,51.194.144.0/22,no-resolve
@@ -957,6 +963,7 @@ IP-CIDR,82.25.188.0/24,no-resolve
 IP-CIDR,82.25.20.0/24,no-resolve
 IP-CIDR,82.26.156.0/24,no-resolve
 IP-CIDR,82.39.253.0/24,no-resolve
+IP-CIDR,82.41.176.0/24,no-resolve
 IP-CIDR,82.47.123.0/24,no-resolve
 IP-CIDR,82.47.124.0/23,no-resolve
 IP-CIDR,83.118.224.0/22,no-resolve

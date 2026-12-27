@@ -1,5 +1,5 @@
 # 策略: 🤖️AI
-# 规则数: 501
+# 规则数: 504
 
 # DOMAIN
 DOMAIN,ai-gateway.vercel.sh
@@ -56,6 +56,7 @@ DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,abacus.ai
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,ai21.com
@@ -278,6 +279,7 @@ DOMAIN-SUFFIX,kilocode.ai
 DOMAIN-SUFFIX,kilocode.app
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,krea.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
@@ -295,7 +297,9 @@ DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,llamaindex.ai
 DOMAIN-SUFFIX,lmnt.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,luma.ai
@@ -458,7 +462,6 @@ DOMAIN-SUFFIX,turbopuffer.com
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,undetectable.ai
-DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vast.ai
 DOMAIN-SUFFIX,vellum.ai
